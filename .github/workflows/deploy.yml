@@ -35,6 +35,14 @@ jobs:
         with:
           enablement: true
 
+      # Sans cela, un site Pages encore réglé sur « Deploy from a branch »
+      # refuse l'artefact produit par actions/deploy-pages.
+      - name: Switch Pages build type to GitHub Actions
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/pages" -f build_type=workflow
+
       - name: Build site
         run: mkdocs build --strict
 
