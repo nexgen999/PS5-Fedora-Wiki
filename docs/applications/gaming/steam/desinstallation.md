@@ -1,10 +1,22 @@
 ---
 title: "Désinstallation"
-order: 54
+order: 3
 ---
 
-Désinstallation de **Steam** et remise du système dans son état d'origine.
+Ces commandes retirent l'application. Les fichiers personnels (profils, jeux, extensions) ne sont pas supprimés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec RPM Fusion (RPM)
+
+Steam est dans RPM Fusion nonfree : si `dnf` ne le trouve pas, ajoute d'abord les dépôts (voir la page RPM Fusion).
+
+```bash
+sudo dnf remove steam
+```
+
+## Avec Flatpak (Flathub)
+
+La version Flatpak ne permet pas d'installer Millennium ni Decky Loader.
+
+```bash
+flatpak uninstall com.valvesoftware.Steam
+```

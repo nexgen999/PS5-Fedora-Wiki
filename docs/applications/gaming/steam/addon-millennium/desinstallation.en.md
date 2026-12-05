@@ -1,10 +1,18 @@
 ---
 title: "Uninstallation"
-order: 57
+order: 3
 ---
 
-Removing **Millennium add-on** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With the official script (sh)
+
+The script checks and installs the latest release. Quit Steam before running it, then start it again.
+
+```bash
+sudo rm -rf \
+/usr/lib/millennium \
+/usr/share/millennium \
+"${XDG_CONFIG_HOME:-$HOME/.config}/millennium" \
+"${XDG_DATA_HOME:-$HOME/.local/share}/millennium"
+```

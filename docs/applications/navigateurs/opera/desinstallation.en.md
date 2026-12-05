@@ -1,10 +1,14 @@
 ---
 title: "Uninstallation"
-order: 46
+order: 3
 ---
 
-Removing **Opera** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With Flatpak (Flathub)
+
+The official RPM package is available on opera.com if you prefer a system-wide install.
+
+```bash
+flatpak uninstall com.opera.Opera
+```

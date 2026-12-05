@@ -1,10 +1,19 @@
 ---
 title: "Présentation"
-order: 34
+order: 1
 ---
 
-Présentation de **AppImage Pool** : rôle, fonctionnalités et intégration dans PS5 Fedora.
+![AppImage Pool, catalogue d'applications AppImage](../../../assets/img/apps/appimagepool.png)
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+*Capture : Flathub*
+
+AppImage Pool est une boutique d'AppImage : il parcourt le catalogue communautaire, télécharge l'application choisie et l'ajoute au menu des applications. C'est la façon la plus simple de découvrir et d'installer des AppImage sans chercher un fichier sur GitHub.
+
+!!! info "Site officiel"
+    [GitHub — AppImagePool](https://github.com/prateekmedia/appimagepool)
+
+## Formats disponibles
+
+- **Flatpak** — boutique graphique, mise à jour automatique
+
+Les commandes sont sur les pages [Installation](installation.md) et [Désinstallation](desinstallation.md).

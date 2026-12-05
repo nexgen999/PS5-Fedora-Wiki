@@ -1,10 +1,20 @@
 ---
 title: "Présentation"
-order: 64
+order: 1
 ---
 
-Présentation de **Lutris** : rôle, fonctionnalités et intégration dans PS5 Fedora.
+![Lutris, fenêtre principale](../../../assets/img/apps/lutris.png)
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+*Capture : Flathub*
+
+Lutris centralise les jeux Linux, Windows (via Wine et Proton) et les émulateurs dans une seule bibliothèque. Des scripts communautaires installent automatiquement les dépendances de nombreux jeux.
+
+!!! info "Site officiel"
+    [lutris.net](https://lutris.net/)
+
+## Formats disponibles
+
+- **RPM** — version suivie par Fedora
+- **Flatpak** — version isolée, parfois plus récente
+
+Les commandes sont sur les pages [Installation](installation.md) et [Désinstallation](desinstallation.md).

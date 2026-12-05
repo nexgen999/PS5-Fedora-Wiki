@@ -1,10 +1,14 @@
 ---
 title: "Uninstallation"
-order: 63
+order: 3
 ---
 
-Removing **Heroic Games Launcher** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With Flatpak (Flathub)
+
+Heroic also publishes an AppImage on its GitHub page for those who prefer a single file.
+
+```bash
+flatpak uninstall com.heroicgameslauncher.hgl
+```

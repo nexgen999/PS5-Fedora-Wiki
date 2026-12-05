@@ -1,10 +1,19 @@
 ---
 title: "Overview"
-order: 44
+order: 1
 ---
 
-Overview of **Opera**: what it does, its features and how it fits into PS5 Fedora.
+![Opera, speed dial page](../../../assets/img/apps/opera.png)
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+*Capture : Flathub*
+
+Opera is a Chromium-based browser with an ad blocker, a built-in VPN and a sidebar for messaging and music apps. On Fedora the easiest build to install comes from Flathub; Opera also publishes an RPM package on its website.
+
+!!! info "Official website"
+    [opera.com](https://www.opera.com/)
+
+## Available formats
+
+- **Flatpak** — install and automatic updates
+
+Commands live on the [Installation](installation.en.md) and [Uninstallation](desinstallation.en.md) pages.

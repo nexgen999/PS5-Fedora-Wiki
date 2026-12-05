@@ -1,10 +1,26 @@
 ---
 title: "Installation"
-order: 53
+order: 2
 ---
 
-Installation de **Steam** sur une PS5 sous Fedora, étape par étape.
+Chaque commande est à coller telle quelle dans un terminal, avec un bouton pour la copier.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+Flathub doit être configuré une fois : voir [Flatpak](../../../depots/flatpak.md).
+
+Steam vient de RPM Fusion nonfree : voir [RPM Fusion](../../../depots/rpm.md).
+
+## Avec RPM Fusion (RPM)
+
+Steam est dans RPM Fusion nonfree : si `dnf` ne le trouve pas, ajoute d'abord les dépôts (voir la page RPM Fusion).
+
+```bash
+sudo dnf install steam
+```
+
+## Avec Flatpak (Flathub)
+
+La version Flatpak ne permet pas d'installer Millennium ni Decky Loader.
+
+```bash
+flatpak install flathub com.valvesoftware.Steam
+```

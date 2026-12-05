@@ -1,10 +1,16 @@
 ---
 title: "Installation"
-order: 71
+order: 2
 ---
 
-Installation de **ProtonUp-Qt** sur une PS5 sous Fedora, étape par étape.
+Chaque commande est à coller telle quelle dans un terminal, avec un bouton pour la copier.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+Flathub doit être configuré une fois : voir [Flatpak](../../../depots/flatpak.md).
+
+## Avec Flatpak (Flathub)
+
+Une AppImage est aussi publiée sur la page GitHub des versions.
+
+```bash
+flatpak install flathub net.davidotek.pupgui2
+```

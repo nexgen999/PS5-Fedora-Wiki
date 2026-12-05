@@ -1,10 +1,19 @@
 ---
 title: "Overview"
-order: 37
+order: 1
 ---
 
-Overview of **Gear Lever**: what it does, its features and how it fits into PS5 Fedora.
+![Gear Lever, an AppImage manager](../../../assets/img/apps/gear-lever.png)
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+*Capture : Flathub*
+
+Gear Lever manages the AppImages you already downloaded: it stores them in a dedicated folder, creates an application-menu entry, handles updates and uninstalls them cleanly. The original AppImage is kept, nothing is installed system-wide.
+
+!!! info "Official website"
+    [Flathub — Gear Lever](https://flathub.org/apps/it.mijorus.gearlever)
+
+## Available formats
+
+- **Flatpak** — recommended, desktop integration
+
+Commands live on the [Installation](installation.en.md) and [Uninstallation](desinstallation.en.md) pages.

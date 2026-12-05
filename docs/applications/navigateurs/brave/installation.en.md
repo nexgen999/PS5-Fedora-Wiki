@@ -1,10 +1,29 @@
 ---
 title: "Installation"
-order: 48
+order: 2
 ---
 
-Installing **Brave** on a PS5 running Fedora, step by step.
+Paste each command as-is into a terminal; every block has a copy button.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+Flathub must be set up once: see [Flatpak](../../../depots/flatpak.md).
+
+## With the Brave repository (RPM)
+
+The first command adds the Brave repository, the second installs the browser.
+
+```bash
+sudo dnf config-manager addrepo \
+  --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
+```
+
+Then:
+
+```bash
+sudo dnf install brave-browser
+```
+
+## With Flatpak (Flathub)
+
+```bash
+flatpak install flathub com.brave.Browser
+```

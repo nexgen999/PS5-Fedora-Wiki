@@ -1,10 +1,14 @@
 ---
 title: "Installation"
-order: 59
+order: 2
 ---
 
-Installing **Decky Loader add-on** on a PS5 running Fedora, step by step.
+Paste each command as-is into a terminal; every block has a copy button.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With the official script (sh)
+
+The script asks for the administrator password. It also runs on a desktop PC, but the target interface remains the Steam Deck one.
+
+```bash
+curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh
+```

@@ -1,10 +1,14 @@
 ---
 title: "Installation"
-order: 56
+order: 2
 ---
 
-Installing **Millennium add-on** on a PS5 running Fedora, step by step.
+Paste each command as-is into a terminal; every block has a copy button.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With the official script (sh)
+
+The script checks and installs the latest release. Quit Steam before running it, then start it again.
+
+```bash
+curl -fsSL "https://steambrew.app/install.sh" | bash
+```

@@ -1,10 +1,14 @@
 ---
 title: "Installation"
-order: 35
+order: 2
 ---
 
-Installing **AppImage Pool** on a PS5 running Fedora, step by step.
+Paste each command as-is into a terminal; every block has a copy button.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+Flathub must be set up once: see [Flatpak](../../../depots/flatpak.md).
+
+## With Flatpak
+
+```bash
+flatpak install flathub io.github.prateekmedia.appimagepool
+```

@@ -1,10 +1,18 @@
 ---
 title: "Désinstallation"
-order: 57
+order: 3
 ---
 
-Désinstallation de **Addon Millennium** et remise du système dans son état d'origine.
+Ces commandes retirent l'application. Les fichiers personnels (profils, jeux, extensions) ne sont pas supprimés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le script officiel (sh)
+
+Le script vérifie et installe la dernière version publiée. Ferme Steam avant de le lancer, et rouvre-le ensuite.
+
+```bash
+sudo rm -rf \
+/usr/lib/millennium \
+/usr/share/millennium \
+"${XDG_CONFIG_HOME:-$HOME/.config}/millennium" \
+"${XDG_DATA_HOME:-$HOME/.local/share}/millennium"
+```

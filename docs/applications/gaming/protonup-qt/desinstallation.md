@@ -1,10 +1,14 @@
 ---
 title: "Désinstallation"
-order: 72
+order: 3
 ---
 
-Désinstallation de **ProtonUp-Qt** et remise du système dans son état d'origine.
+Ces commandes retirent l'application. Les fichiers personnels (profils, jeux, extensions) ne sont pas supprimés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec Flatpak (Flathub)
+
+Une AppImage est aussi publiée sur la page GitHub des versions.
+
+```bash
+flatpak uninstall net.davidotek.pupgui2
+```

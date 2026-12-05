@@ -1,10 +1,18 @@
 ---
 title: "Uninstallation"
-order: 66
+order: 3
 ---
 
-Removing **Lutris** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With the Fedora package (RPM)
+
+```bash
+sudo dnf remove lutris
+```
+
+## With Flatpak (Flathub)
+
+```bash
+flatpak uninstall net.lutris.Lutris
+```

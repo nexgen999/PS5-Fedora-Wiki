@@ -1,10 +1,22 @@
 ---
 title: "Uninstallation"
-order: 43
+order: 3
 ---
 
-Removing **Firefox** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With the Fedora package (RPM)
+
+Firefox is usually already installed: this command then only updates it.
+
+```bash
+sudo dnf remove firefox
+```
+
+## With Flatpak (Flathub)
+
+Both builds can coexist, but they share neither profiles nor extensions.
+
+```bash
+flatpak uninstall org.mozilla.firefox
+```

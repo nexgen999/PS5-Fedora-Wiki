@@ -1,10 +1,26 @@
 ---
 title: "Désinstallation"
-order: 49
+order: 3
 ---
 
-Désinstallation de **Brave** et remise du système dans son état d'origine.
+Ces commandes retirent l'application. Les fichiers personnels (profils, jeux, extensions) ne sont pas supprimés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le dépôt Brave (RPM)
+
+La première commande ajoute le dépôt Brave, la seconde installe le navigateur.
+
+```bash
+sudo dnf remove brave-browser
+```
+
+Puis :
+
+```bash
+sudo rm /etc/yum.repos.d/brave-browser.repo
+```
+
+## Avec Flatpak (Flathub)
+
+```bash
+flatpak uninstall com.brave.Browser
+```

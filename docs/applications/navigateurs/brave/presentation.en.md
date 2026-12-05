@@ -1,10 +1,20 @@
 ---
 title: "Overview"
-order: 47
+order: 1
 ---
 
-Overview of **Brave**: what it does, its features and how it fits into PS5 Fedora.
+![Brave, welcome page](../../../assets/img/apps/brave.png)
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+*Capture : Flathub*
+
+Brave is a Chromium-based browser that blocks ads and trackers by default. It is the easiest browser to install as an RPM, because Brave runs its own repository (already covered on the repositories page).
+
+!!! info "Official website"
+    [brave.com](https://brave.com/)
+
+## Available formats
+
+- **RPM** — updated through dnf
+- **Flatpak** — sandboxed build
+
+Commands live on the [Installation](installation.en.md) and [Uninstallation](desinstallation.en.md) pages.

@@ -1,10 +1,16 @@
 ---
 title: "Installation"
-order: 45
+order: 2
 ---
 
-Installing **Opera** on a PS5 running Fedora, step by step.
+Paste each command as-is into a terminal; every block has a copy button.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+Flathub must be set up once: see [Flatpak](../../../depots/flatpak.md).
+
+## With Flatpak (Flathub)
+
+The official RPM package is available on opera.com if you prefer a system-wide install.
+
+```bash
+flatpak install flathub com.opera.Opera
+```

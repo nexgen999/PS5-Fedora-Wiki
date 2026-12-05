@@ -1,10 +1,19 @@
 ---
 title: "Overview"
-order: 61
+order: 1
 ---
 
-Overview of **Heroic Games Launcher**: what it does, its features and how it fits into PS5 Fedora.
+![Heroic Games Launcher, library](../../../assets/img/apps/heroic.png)
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+*Capture : Flathub*
+
+Heroic Games Launcher is a free launcher for Epic Games Store, GOG and Amazon Games titles. It manages several Wine and Proton builds, installs games wherever you want and signs in to the official accounts.
+
+!!! info "Official website"
+    [heroicgameslauncher.com](https://heroicgameslauncher.com/)
+
+## Available formats
+
+- **Flatpak** — method recommended by the project
+
+Commands live on the [Installation](installation.en.md) and [Uninstallation](desinstallation.en.md) pages.

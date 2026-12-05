@@ -1,10 +1,14 @@
 ---
 title: "Installation"
-order: 56
+order: 2
 ---
 
-Installation de **Addon Millennium** sur une PS5 sous Fedora, étape par étape.
+Chaque commande est à coller telle quelle dans un terminal, avec un bouton pour la copier.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le script officiel (sh)
+
+Le script vérifie et installe la dernière version publiée. Ferme Steam avant de le lancer, et rouvre-le ensuite.
+
+```bash
+curl -fsSL "https://steambrew.app/install.sh" | bash
+```

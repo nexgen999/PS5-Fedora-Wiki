@@ -1,10 +1,20 @@
 ---
 title: "Overview"
-order: 41
+order: 1
 ---
 
-Overview of **Firefox**: what it does, its features and how it fits into PS5 Fedora.
+![Firefox on GNOME](../../../assets/img/apps/firefox.png)
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+*Capture : Flathub*
+
+Firefox is Fedora's default browser. It plays videos and uses hardware acceleration through the codecs installed by RPM Fusion. The RPM build is the one Fedora ships; the Flatpak build is sandboxed and updates on its own.
+
+!!! info "Official website"
+    [mozilla.org/firefox](https://www.mozilla.org/firefox/)
+
+## Available formats
+
+- **RPM** — system-integrated build, shipped by Fedora
+- **Flatpak** — sandboxed build, updated independently
+
+Commands live on the [Installation](installation.en.md) and [Uninstallation](desinstallation.en.md) pages.

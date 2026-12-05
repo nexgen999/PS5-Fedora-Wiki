@@ -1,10 +1,19 @@
 ---
 title: "Présentation"
-order: 55
+order: 1
 ---
 
-Présentation de **Addon Millennium** : rôle, fonctionnalités et intégration dans PS5 Fedora.
+![Millennium, page de réglages dans Steam](../../../../assets/img/apps/millennium.png)
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+*Capture : steambrew.app*
+
+Millennium est un mod open source du client Steam : il ajoute des thèmes CSS et des plugins (TypeScript, Lua) pour personnaliser entièrement l'interface, puis un menu de réglages dans Steam. Il s'installe par script et ne fonctionne qu'avec Steam installé en RPM, pas la version Flatpak.
+
+!!! info "Site officiel"
+    [steambrew.app](https://steambrew.app/)
+
+## Formats disponibles
+
+- **Script** — Steam doit être installé en RPM
+
+Les commandes sont sur les pages [Installation](installation.md) et [Désinstallation](desinstallation.md).

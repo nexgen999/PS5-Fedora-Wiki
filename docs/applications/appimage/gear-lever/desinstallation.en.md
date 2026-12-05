@@ -1,10 +1,12 @@
 ---
 title: "Uninstallation"
-order: 39
+order: 3
 ---
 
-Removing **Gear Lever** and restoring the system to its original state.
+These commands remove the application. Personal files (profiles, games, extensions) are not deleted unless stated otherwise.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+## With Flatpak
+
+```bash
+flatpak uninstall it.mijorus.gearlever
+```

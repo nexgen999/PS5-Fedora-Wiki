@@ -1,10 +1,14 @@
 ---
 title: "Désinstallation"
-order: 60
+order: 3
 ---
 
-Désinstallation de **Addon Decky Loader** et remise du système dans son état d'origine.
+Ces commandes retirent l'application. Les fichiers personnels (profils, jeux, extensions) ne sont pas supprimés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le script officiel (sh)
+
+Le script demande le mot de passe administrateur. Il fonctionne aussi sur un PC de bureau, mais l'interface visée reste celle de la Steam Deck.
+
+```bash
+curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/uninstall.sh | sh
+```
