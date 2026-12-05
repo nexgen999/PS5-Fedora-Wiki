@@ -45,3 +45,6 @@ title: Ma page
 order: 4
 ---
 ```
+
+Pour une page traduite, utiliser le suffixe de langue : `ma-page.md` (français)
+et `ma-page.en.md` (anglais).

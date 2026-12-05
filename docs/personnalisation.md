@@ -31,9 +31,32 @@ Pour changer une couleur, modifier la variable correspondante dans
 
 ## Disposition
 
-Le thème place nativement le sommaire « On This Page » à droite. Il est ramené
-à gauche, juste après la navigation, par une règle sur la rangée
-`[data-slot="docs"]` (voir la fin de `docs/css/fedora.css`).
+La navigation est une colonne de 240 px à gauche ; le sommaire « Sur cette page »
+du thème est masqué pour laisser toute la largeur restante à la documentation
+(voir `docs/css/fedora.css`).
+
+## Langues
+
+Le site est bilingue, grâce à `mkdocs-static-i18n` :
+
+- le français est la langue par défaut et est servi à la racine `/` ;
+- chaque page peut être traduite avec le suffixe `.en.md` et se retrouve alors
+  sous `/en/…` ;
+- avec `fallback_to_default: true`, une page non traduite affiche simplement la
+  version par défaut : inutile de dupliquer tout le wiki ;
+- le sélecteur FR / EN de l'en-tête vient de `docs/js/lang-switch.js`, car le
+  thème shadcn n'a pas de sélecteur de langue natif.
+
+## Extensions et plugins
+
+- `mkdocs-static-i18n` — versions française et anglaise de chaque page.
+- `mkdocs-glightbox` — les images s'ouvrent en grand, avec le texte alternatif
+  comme légende.
+- `mkdocs-video` — `![type:video](…)` intègre un lecteur YouTube ou Vimeo.
+- `mkdocs-minify-plugin` — minifie le HTML, le CSS et le JS produits.
+
+Voir [Écrire une page](redaction.md) pour la syntaxe des images, des vidéos et
+des boutons de téléchargement.
 
 ## Options du thème
 

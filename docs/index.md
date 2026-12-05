@@ -70,6 +70,7 @@ place, les pages de contenu arrivent au fur et à mesure.
 
 - [Installation](installation.md) — installer l'outillage et lancer le wiki en local.
 - [Personnalisation](personnalisation.md) — palette Fedora, typographie et disposition.
+- [Écrire une page](redaction.md) — images, vidéos, boutons de téléchargement.
 
 !!! tip "Contribuer"
     Les pages sont des fichiers Markdown dans `docs/`. Pour ajouter une page,

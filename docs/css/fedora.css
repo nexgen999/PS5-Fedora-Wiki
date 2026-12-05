@@ -203,6 +203,65 @@
   background: var(--accent);
 }
 
+/* --- Boutons (téléchargements, liens d'action) ---------------------------- */
+.fedora-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.6rem;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.fedora-button:hover {
+  background: #294172;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.dark .fedora-button:hover {
+  background: #3c6eb4;
+  color: #ffffff;
+}
+
+/* --- Sélecteur de langue FR / EN (injecté par js/lang-switch.js) ---------- */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--muted);
+}
+
+.lang-switch a {
+  padding: 0.1rem 0.45rem;
+  border-radius: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--muted-foreground);
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  color: var(--primary);
+}
+
+.lang-switch a[aria-current="true"] {
+  background: var(--background);
+  color: var(--primary);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
 /* Logo Fedora un peu plus visible dans la barre du haut */
 svg[role="img"] {
   width: 1.5rem !important;

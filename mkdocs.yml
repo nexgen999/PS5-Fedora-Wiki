@@ -21,13 +21,58 @@ theme:
 extra_css:
   - css/fedora.css
 
+extra_javascript:
+  - js/lang-switch.js
+
 nav:
   - Accueil: index.md
-  - Guide d'installation (FR): guides/ps5-setup-guide.md
-  - Setup guide (EN): guides/ps5-setup-guide-en.md
+  - Guide d'installation: guides/ps5-setup-guide.md
   - Commandes: commandes.md
+  - Écrire une page: redaction.md
   - Installation du wiki: installation.md
   - Personnalisation: personnalisation.md
+
+plugins:
+  - search:
+      lang: [fr, en]
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: false
+      reconfigure_search: true
+      languages:
+        - locale: fr
+          name: Français
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          theme:
+            locale: en
+          nav_translations:
+            Accueil: Home
+            Guide d'installation: Installation guide
+            Commandes: Commands
+            Écrire une page: Writing a page
+            Installation du wiki: Wiki setup
+            Personnalisation: Customization
+  # mkdocs-video doit passer avant glightbox, sinon la vidéo est aussi
+  # transformée en lien de lightbox (iframe dans un <a>).
+  - mkdocs-video:
+      is_video: false
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      zoomable: true
+      draggable: true
+      auto_caption: true
+  - minify:
+      minify_html: true
+      minify_css: true
+      minify_js: true
 
 markdown_extensions:
   - attr_list
