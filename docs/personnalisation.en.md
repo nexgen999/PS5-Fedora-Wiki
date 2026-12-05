@@ -53,17 +53,31 @@ A name followed by `:` and no file creates a category; a name followed by a
   pages is active;
 - the pages of the deepest level below.
 
-!!! warning "Three levels at most"
-    The theme only renders two levels of categories: beyond that, pages on the
-    fourth level are dropped from the sidebar (they stay reachable by URL and
-    through search).
+!!! note "Menu depth"
+    The stock theme only renders two levels of categories: beyond that, pages on
+    the fourth level are dropped from the sidebar. The wiki therefore ships a
+    template override,
+    [`overrides/templates/sidebar_section.html`](https://github.com/nexgen999/PS5-Fedora-Wiki/blob/main/overrides/templates/sidebar_section.html),
+    enabled by `theme.custom_dir: overrides` in `mkdocs.yml`: sub-categories are
+    rendered recursively, so a path such as "Installing applications › Gaming ›
+    Steam › Millennium add-on › Overview" is shown in full.
+
+### Section index
+
+A category title is not clickable in the theme. So that a category stays
+reachable, every category that itself contains sub-categories starts with an
+`index.md` page (titled "Index") listing its pages and sub-categories: this is
+the case for "First boot", "Installing applications", "Gaming" or "Steam". A
+category whose children are all pages needs no index: the sidebar lists them
+directly.
 
 Two things to know:
 
 - pages are ordered by their front matter (`order: 3`), categories by their
   position in `nav`;
 - every category name must also be added to the i18n `nav_translations`,
-  otherwise the English build keeps the French title.
+  otherwise the English build keeps the French title. Titles containing `:` must
+  be quoted in both `nav` and `nav_translations`.
 
 For categories in the top bar instead, the theme offers `topbar_sections: true`:
 the sidebar then only lists the pages of the active category.

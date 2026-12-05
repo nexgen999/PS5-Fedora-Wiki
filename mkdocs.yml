@@ -6,6 +6,7 @@ repo_name: nexgen999/PS5-Fedora-Wiki
 
 theme:
   name: shadcn
+  custom_dir: overrides
   icon: assets/fedora.svg
   locale: fr
   show_title: true
@@ -25,12 +26,122 @@ extra_javascript:
   - js/lang-switch.js
 
 nav:
-  - Accueil: index.md
-  - Guide d'installation: guides/ps5-setup-guide.md
-  - Commandes: commandes.md
-  - Écrire une page: redaction.md
-  - Installation du wiki: installation.md
-  - Personnalisation: personnalisation.md
+  - "Accueil": index.md
+  - "Bienvenue":
+    - "Présentation du projet : PS5 Fedora": bienvenue/presentation-du-projet.md
+    - "Distributions disponibles": bienvenue/distributions.md
+    - "Liens et références utiles": bienvenue/liens-utiles.md
+  - "Guide d'installation":
+    - "Matériel requis": guide-installation/materiel-requis.md
+    - "Flash de l'image avec balenaEtcher": guide-installation/flash-image.md
+    - "Lancement depuis la PS5": guide-installation/lancement-ps5.md
+    - "Guide complet : Fedora 45 sur PS5": guides/ps5-setup-guide.md
+  - "Premier démarrage":
+    - "Index": premier-demarrage/index.md
+    - "Configuration de base":
+      - "Réglages vidéo": premier-demarrage/configuration-base/ecran.md
+      - "Réglages audio": premier-demarrage/configuration-base/audio.md
+      - "Date et heure": premier-demarrage/configuration-base/date-heure.md
+      - "Réglages clavier": premier-demarrage/configuration-base/clavier.md
+      - "Région et langue": premier-demarrage/configuration-base/region-langue.md
+    - "Configuration spécifique à la PS5":
+      - "Index": premier-demarrage/configuration-ps5/index.md
+      - "PS5 Fan Boost":
+        - "Présentation": premier-demarrage/configuration-ps5/fan-boost/presentation.md
+        - "Installation": premier-demarrage/configuration-ps5/fan-boost/installation.md
+        - "Désinstallation": premier-demarrage/configuration-ps5/fan-boost/desinstallation.md
+      - "PS5 Hardware Control":
+        - "Présentation": premier-demarrage/configuration-ps5/hardware-control/presentation.md
+        - "Installation": premier-demarrage/configuration-ps5/hardware-control/installation.md
+        - "Désinstallation": premier-demarrage/configuration-ps5/hardware-control/desinstallation.md
+      - "Hardware Control (Decky Loader)":
+        - "Présentation": premier-demarrage/configuration-ps5/hardware-control-decky/presentation.md
+        - "Installation": premier-demarrage/configuration-ps5/hardware-control-decky/installation.md
+        - "Désinstallation": premier-demarrage/configuration-ps5/hardware-control-decky/desinstallation.md
+      - "Gestion de l'énergie": premier-demarrage/configuration-ps5/gestion-energie.md
+  - "Ajout des dépôts":
+    - "Dépôts RPM et universe": depots/rpm.md
+    - "Flatpak": depots/flatpak.md
+    - "Autres dépôts": depots/autres.md
+  - "Installation des applications":
+    - "Index": applications/index.md
+    - "Applications recommandées":
+      - "Index": applications/recommandees/index.md
+      - "GNOME Shell extensions":
+        - "Présentation": applications/recommandees/gnome-shell-extensions/presentation.md
+        - "Liste des modules recommandés": applications/recommandees/gnome-shell-extensions/liste-modules.md
+      - "Bazaar": applications/recommandees/bazaar.md
+    - "AppImage":
+      - "Index": applications/appimage/index.md
+      - "Présentation et configuration": applications/appimage/presentation.md
+      - "AppImage Pool":
+        - "Présentation": applications/appimage/appimage-pool/presentation.md
+        - "Installation": applications/appimage/appimage-pool/installation.md
+        - "Désinstallation": applications/appimage/appimage-pool/desinstallation.md
+      - "Gear Lever":
+        - "Présentation": applications/appimage/gear-lever/presentation.md
+        - "Installation": applications/appimage/gear-lever/installation.md
+        - "Désinstallation": applications/appimage/gear-lever/desinstallation.md
+    - "Navigateurs":
+      - "Index": applications/navigateurs/index.md
+      - "Firefox":
+        - "Présentation": applications/navigateurs/firefox/presentation.md
+        - "Installation": applications/navigateurs/firefox/installation.md
+        - "Désinstallation": applications/navigateurs/firefox/desinstallation.md
+      - "Opera":
+        - "Présentation": applications/navigateurs/opera/presentation.md
+        - "Installation": applications/navigateurs/opera/installation.md
+        - "Désinstallation": applications/navigateurs/opera/desinstallation.md
+      - "Brave":
+        - "Présentation": applications/navigateurs/brave/presentation.md
+        - "Installation": applications/navigateurs/brave/installation.md
+        - "Désinstallation": applications/navigateurs/brave/desinstallation.md
+    - "Gaming":
+      - "Index": applications/gaming/index.md
+      - "Steam":
+        - "Index": applications/gaming/steam/index.md
+        - "Présentation": applications/gaming/steam/presentation.md
+        - "Installation": applications/gaming/steam/installation.md
+        - "Désinstallation": applications/gaming/steam/desinstallation.md
+        - "Addon Millennium":
+          - "Présentation": applications/gaming/steam/addon-millennium/presentation.md
+          - "Installation": applications/gaming/steam/addon-millennium/installation.md
+          - "Désinstallation": applications/gaming/steam/addon-millennium/desinstallation.md
+        - "Addon Decky Loader":
+          - "Présentation": applications/gaming/steam/addon-decky-loader/presentation.md
+          - "Installation": applications/gaming/steam/addon-decky-loader/installation.md
+          - "Désinstallation": applications/gaming/steam/addon-decky-loader/desinstallation.md
+      - "Heroic Games Launcher":
+        - "Présentation": applications/gaming/heroic/presentation.md
+        - "Installation": applications/gaming/heroic/installation.md
+        - "Désinstallation": applications/gaming/heroic/desinstallation.md
+      - "Lutris":
+        - "Présentation": applications/gaming/lutris/presentation.md
+        - "Installation": applications/gaming/lutris/installation.md
+        - "Désinstallation": applications/gaming/lutris/desinstallation.md
+      - "Universe":
+        - "Présentation": applications/gaming/universe/presentation.md
+        - "Installation": applications/gaming/universe/installation.md
+        - "Désinstallation": applications/gaming/universe/desinstallation.md
+      - "ProtonUp-Qt":
+        - "Présentation": applications/gaming/protonup-qt/presentation.md
+        - "Installation": applications/gaming/protonup-qt/installation.md
+        - "Désinstallation": applications/gaming/protonup-qt/desinstallation.md
+  - "Installation des composants":
+    - "Python": composants/python.md
+    - "Node.js": composants/nodejs.md
+    - "Autres composants": composants/autres.md
+  - "Commandes Fedora": commandes.md
+  - "Vidéos guide": videos.md
+  - "Guides et explications":
+    - "AppImage": explications/appimage.md
+    - "RPM": explications/rpm.md
+    - "Flatpak": explications/flatpak.md
+    - "Scripts SH": explications/sh.md
+  - "Le wiki":
+    - "Installation du wiki": installation.md
+    - "Personnalisation": personnalisation.md
+    - "Écrire une page": redaction.md
 
 plugins:
   - search:
@@ -51,12 +162,71 @@ plugins:
           theme:
             locale: en
           nav_translations:
-            Accueil: Home
-            Guide d'installation: Installation guide
-            Commandes: Commands
-            Écrire une page: Writing a page
-            Installation du wiki: Wiki setup
-            Personnalisation: Customization
+            "Accueil": "Home"
+            "Bienvenue": "Welcome"
+            "Présentation du projet : PS5 Fedora": "Project overview: PS5 Fedora"
+            "Distributions disponibles": "Available images"
+            "Liens et références utiles": "Useful links and references"
+            "Guide d'installation": "Installation guide"
+            "Matériel requis": "Required hardware"
+            "Flash de l'image avec balenaEtcher": "Flashing the image with balenaEtcher"
+            "Lancement depuis la PS5": "Booting from the PS5"
+            "Guide complet : Fedora 45 sur PS5": "Full guide: Fedora 45 on PS5"
+            "Premier démarrage": "First boot"
+            "Index": "Index"
+            "Configuration de base": "Basic setup"
+            "Réglages vidéo": "Video settings"
+            "Réglages audio": "Audio settings"
+            "Date et heure": "Time and date"
+            "Réglages clavier": "Keyboard settings"
+            "Région et langue": "Regional settings"
+            "Configuration spécifique à la PS5": "PS5-specific setup"
+            "PS5 Fan Boost": "PS5 Fan Boost"
+            "Présentation": "Overview"
+            "Installation": "Installation"
+            "Désinstallation": "Uninstallation"
+            "PS5 Hardware Control": "PS5 Hardware Control"
+            "Hardware Control (Decky Loader)": "Hardware Control (Decky Loader)"
+            "Gestion de l'énergie": "Power management"
+            "Ajout des dépôts": "Adding repositories"
+            "Dépôts RPM et universe": "RPM and universe repositories"
+            "Flatpak": "Flatpak"
+            "Autres dépôts": "Other repositories"
+            "Installation des applications": "Installing applications"
+            "Applications recommandées": "Recommended applications"
+            "GNOME Shell extensions": "GNOME Shell extensions"
+            "Liste des modules recommandés": "List of recommended extensions"
+            "Bazaar": "Bazaar"
+            "AppImage": "AppImage"
+            "Présentation et configuration": "Overview and configuration"
+            "AppImage Pool": "AppImage Pool"
+            "Gear Lever": "Gear Lever"
+            "Navigateurs": "Web browsers"
+            "Firefox": "Firefox"
+            "Opera": "Opera"
+            "Brave": "Brave"
+            "Gaming": "Gaming"
+            "Steam": "Steam"
+            "Addon Millennium": "Millennium add-on"
+            "Addon Decky Loader": "Decky Loader add-on"
+            "Heroic Games Launcher": "Heroic Games Launcher"
+            "Lutris": "Lutris"
+            "Universe": "Universe"
+            "ProtonUp-Qt": "ProtonUp-Qt"
+            "Installation des composants": "Installing components"
+            "Python": "Python"
+            "Node.js": "Node.js"
+            "Autres composants": "Other components"
+            "Commandes Fedora": "Fedora commands"
+            "Vidéos guide": "Video guides"
+            "Guides et explications": "Guides and explanations"
+            "RPM": "RPM"
+            "Scripts SH": "SH scripts"
+            "Le wiki": "The wiki"
+            "Installation du wiki": "Wiki setup"
+            "Personnalisation": "Customization"
+            "Écrire une page": "Writing a page"
+
   # mkdocs-video doit passer avant glightbox, sinon la vidéo est aussi
   # transformée en lien de lightbox (iframe dans un <a>).
   - mkdocs-video:

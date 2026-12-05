@@ -56,17 +56,33 @@ Un nom suivi de `:` sans fichier crée une catégorie ; un nom suivi d'un fichie
   pages est active ;
 - les pages du niveau atteint en dessous.
 
-!!! warning "Trois niveaux au maximum"
-    Le thème n'affiche que deux niveaux de catégories : au-delà, les pages du
-    quatrième niveau sont ignorées dans la barre latérale (elles restent
-    accessibles par leur URL et la recherche).
+!!! note "Profondeur des menus"
+    Le thème d'origine n'affiche que deux niveaux de catégories : au-delà, les
+    pages du quatrième niveau sont ignorées dans la barre latérale. La wiki
+    embarque donc une surcharge de gabarit,
+    [`overrides/templates/sidebar_section.html`](https://github.com/nexgen999/PS5-Fedora-Wiki/blob/main/overrides/templates/sidebar_section.html),
+    activée par `theme.custom_dir: overrides` dans `mkdocs.yml` : les
+    sous-catégories y sont rendues de façon récursive et un chemin comme
+    « Installation des applications › Gaming › Steam › Addon Millennium ›
+    Présentation » s'affiche en entier.
+
+### Index de section
+
+Le nom d'une catégorie n'est pas cliquable dans le thème. Pour qu'une catégorie
+reste atteignable, chaque catégorie qui contient elle-même des sous-catégories
+commence par une page `index.md` (titre « Index ») qui liste ses pages et ses
+sous-catégories : c'est le cas de « Premier démarrage », « Installation des
+applications », « Gaming » ou « Steam ». Une catégorie dont les enfants sont
+uniquement des pages n'a pas besoin d'index : la barre latérale les affiche
+directement.
 
 Deux points à connaître :
 
 - l'ordre des pages est celui du front matter (`order: 3`), l'ordre des
   catégories est celui de `nav` ;
 - chaque nom de catégorie doit être ajouté à `nav_translations` du plugin i18n,
-  sinon la version anglaise garde le titre français.
+  sinon la version anglaise garde le titre français. Les titres qui contiennent
+  `:` doivent être entre guillemets dans `nav` et `nav_translations`.
 
 Pour des catégories directement dans la barre du haut, le thème propose
 l'option `topbar_sections: true` : la barre latérale n'affiche plus que les pages
