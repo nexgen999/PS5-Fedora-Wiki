@@ -6,6 +6,7 @@ repo_name: nexgen999/PS5-Fedora-Wiki
 
 theme:
   name: shadcn
+  icon: assets/fedora.svg
   show_title: true
   show_stargazers: true
   hide_source_files: true
