@@ -14,11 +14,18 @@ theme:
     dark: github-dark
   # Requis : avec `pymdownx.arithmatex`, le thème plante si katex_options vaut null.
   katex_options: {}
+  accent: "#3C6EB4"
+
+extra_css:
+  - css/fedora.css
 
 nav:
   - Accueil: index.md
+  - Installation: installation.md
+  - Personnalisation: personnalisation.md
 
 markdown_extensions:
+  - attr_list
   - admonition
   - footnotes
   - tables
