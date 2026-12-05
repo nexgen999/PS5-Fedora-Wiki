@@ -1,0 +1,38 @@
+site_name: PS5-Fedora-Wiki
+site_description: Documentation pour faire tourner et gérer une PS5 sous Fedora.
+site_url: https://nexgen999.github.io/PS5-Fedora-Wiki/
+repo_url: https://github.com/nexgen999/PS5-Fedora-Wiki
+repo_name: nexgen999/PS5-Fedora-Wiki
+
+theme:
+  name: shadcn
+  show_title: true
+  show_stargazers: true
+  hide_source_files: false
+  pygments_style:
+    light: shadcn-light
+    dark: github-dark
+  # Requis : avec `pymdownx.arithmatex`, le thème plante si katex_options vaut null.
+  katex_options: {}
+
+nav:
+  - Accueil: index.md
+
+markdown_extensions:
+  - admonition
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.blocks.caption
+  - pymdownx.blocks.details
+  - pymdownx.blocks.tab
