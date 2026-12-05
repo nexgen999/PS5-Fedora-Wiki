@@ -84,9 +84,14 @@ the sidebar then only lists the pages of the active category.
 
 ## Layout
 
-Navigation is a 240 px column on the left; the theme's "On this page" summary is
+Navigation is a 256 px column on the left; the theme's "On this page" summary is
 hidden so the documentation gets the full remaining width (see
 `docs/css/fedora.css`).
+
+The theme fixes the height of sidebar entries (30 px), so a label wrapping onto
+two lines used to overlap the next entry. `docs/css/fedora.css` makes those
+heights flexible, adds a little breathing room between entries and tightens the
+indentation of nested levels, so deep menus stay readable.
 
 ## Languages
 

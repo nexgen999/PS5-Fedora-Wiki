@@ -90,9 +90,14 @@ de la catégorie active.
 
 ## Disposition
 
-La navigation est une colonne de 240 px à gauche ; le sommaire « Sur cette page »
+La navigation est une colonne de 256 px à gauche ; le sommaire « Sur cette page »
 du thème est masqué pour laisser toute la largeur restante à la documentation
 (voir `docs/css/fedora.css`).
+
+Le thème fige la hauteur des entrées de la barre latérale (30 px) : un libellé
+qui passe sur deux lignes débordait sur l'entrée suivante. `docs/css/fedora.css`
+rend ces hauteurs extensibles, ajoute un peu d'air entre les entrées et resserre
+l'indentation des sous-niveaux, pour que les menus profonds restent lisibles.
 
 ## Langues
 

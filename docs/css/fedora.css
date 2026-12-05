@@ -89,7 +89,7 @@
    pour que la documentation occupe toute la largeur restante.
    ------------------------------------------------------------------------- */
 [data-slot="sidebar-wrapper"] {
-  --sidebar-width: 15rem !important; /* 240px */
+  --sidebar-width: 16rem !important; /* 256px : les menus profonds restent lisibles */
 }
 
 [data-slot="sidebar"] {
@@ -153,6 +153,47 @@
 [data-slot="sidebar"] [data-slot="sidebar-menu"],
 [data-slot="sidebar"] a {
   font-size: 0.95rem;
+}
+
+/* --- Barre latérale : libellés longs et menus profonds --------------------
+   Le thème fige la hauteur des entrées (30 px) et des catégories (32 px) : dès
+   qu'un libellé passe sur deux lignes, il déborde sur l'entrée suivante. On
+   rend les hauteurs extensibles, on garde un interligne serré, on resserre
+   l'indentation des sous-niveaux et on aère la colonne.
+   ------------------------------------------------------------------------- */
+[data-slot="sidebar"] [data-slot="sidebar-menu-button"],
+[data-slot="sidebar"] [data-slot="collapsible-trigger"] {
+  height: auto;
+  min-height: 1.875rem;
+  padding-block: 0.25rem;
+  line-height: 1.3;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+[data-slot="sidebar"] [data-slot="collapsible-trigger"] {
+  min-height: 2rem;
+  padding-block: 0.3rem;
+}
+
+[data-slot="sidebar"] [data-slot="sidebar-group-label"] {
+  height: auto;
+  min-height: 2rem;
+  padding-block: 0.35rem;
+  line-height: 1.25;
+}
+
+/* Un peu d'air entre deux entrées quand un libellé occupe deux lignes */
+[data-slot="sidebar"] [data-slot="sidebar-menu"],
+[data-slot="sidebar"] [data-slot="sidebar-menu-sub"] {
+  gap: 0.2rem;
+}
+
+/* Indentation plus douce : les niveaux 4 et 5 gardent de la largeur */
+[data-slot="sidebar"] [data-slot="sidebar-menu-sub"] {
+  margin-left: 0.5rem;
+  padding-left: 0.4rem;
 }
 
 /* --- Blocs de code : cadre, coloration et bouton « copier » ---------------- */
