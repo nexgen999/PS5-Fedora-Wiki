@@ -84,9 +84,9 @@
 
 /* --- Mise en page : grande zone de documentation -------------------------
    Le thème fixe la colonne de navigation à 288 px (style inline sur
-   [data-slot="sidebar-wrapper"]) et le sommaire à 288 px (classe w-72).
-   On ramène la navigation à 240 px, on la fait remplir cette largeur, et on
-   ramène le sommaire à 208 px pour laisser respirer le contenu.
+   [data-slot="sidebar-wrapper"]) et ajoute une colonne de sommaire à droite.
+   On ramène la navigation à 240 px et on masque le sommaire « Sur cette page »
+   pour que la documentation occupe toute la largeur restante.
    ------------------------------------------------------------------------- */
 [data-slot="sidebar-wrapper"] {
   --sidebar-width: 15rem !important; /* 240px */
@@ -96,17 +96,15 @@
   --sidebar-menu-width: 100% !important;
 }
 
-@media (min-width: 1280px) {
-  [data-slot="docs"] > .ml-auto {
-    width: 13rem; /* 208px */
-    padding-right: 0.75rem;
-  }
+/* Sommaire « Sur cette page » désactivé (ce n'est pas obligatoire) */
+[data-slot="docs"] > .ml-auto {
+  display: none;
 }
 
 /* Le contenu prend toute la place restante, avec une marge de respiration */
 [data-slot="docs"] > .flex {
   padding-left: 2rem;
-  padding-right: 1rem;
+  padding-right: 2rem;
 }
 
 [data-slot="docs"] article {
@@ -155,28 +153,6 @@
 [data-slot="sidebar"] [data-slot="sidebar-menu"],
 [data-slot="sidebar"] a {
   font-size: 0.95rem;
-}
-
-/* Sommaire « Sur cette page » : même lisibilité que le menu de gauche */
-[data-slot="docs"] > .ml-auto {
-  font-size: 0.95rem;
-}
-
-/* Le thème impose `div#toc a { font-size: .8rem }` : même sélecteur, plus bas */
-div#toc a {
-  font-size: 0.95rem;
-  line-height: 1.45;
-}
-
-/* Les sous-sections restent légèrement plus petites */
-div#toc a[data-depth="3"] {
-  font-size: 0.9rem;
-}
-
-/* Le libellé « Sur cette page » reste discret mais lisible */
-[data-slot="docs"] > .ml-auto p {
-  font-size: 0.8rem;
-  letter-spacing: 0.02em;
 }
 
 /* --- Blocs de code : cadre, coloration et bouton « copier » ---------------- */
