@@ -76,6 +76,14 @@ applications », « Gaming » ou « Steam ». Une catégorie dont les enfants so
 uniquement des pages n'a pas besoin d'index : la barre latérale les affiche
 directement.
 
+### Catégories repliables
+
+Les catégories de premier niveau sont repliables : seule celle de la page en
+cours est ouverte au chargement, et son titre reste collé en haut de la barre
+latérale pendant le défilement. Cette variante vient de
+`overrides/templates/sidebar.html` ; les sous-catégories, elles, s'ouvrent au
+clic et s'ouvrent automatiquement quand elles contiennent la page affichée.
+
 Deux points à connaître :
 
 - l'ordre des pages est celui du front matter (`order: 3`), l'ordre des

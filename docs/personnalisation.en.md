@@ -71,6 +71,14 @@ the case for "First boot", "Installing applications", "Gaming" or "Steam". A
 category whose children are all pages needs no index: the sidebar lists them
 directly.
 
+### Collapsible categories
+
+Top-level categories are collapsible: only the one containing the current page
+is open on load, and its title sticks to the top of the sidebar while
+scrolling. This variant comes from `overrides/templates/sidebar.html`;
+sub-categories open on click, and open automatically when they contain the
+displayed page.
+
 Two things to know:
 
 - pages are ordered by their front matter (`order: 3`), categories by their

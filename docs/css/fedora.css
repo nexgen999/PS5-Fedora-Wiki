@@ -177,11 +177,25 @@
   padding-block: 0.3rem;
 }
 
+/* Catégories de premier niveau : cliquables, collantes pendant le défilement */
 [data-slot="sidebar"] [data-slot="sidebar-group-label"] {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   height: auto;
   min-height: 2rem;
   padding-block: 0.35rem;
   line-height: 1.25;
+  width: 100%;
+  gap: 0.25rem;
+  cursor: pointer;
+  text-align: left;
+  background-color: var(--background);
+}
+
+[data-slot="sidebar"] [data-slot="sidebar-group-label"]:hover {
+  color: var(--sidebar-accent-foreground);
+  background-color: var(--sidebar-accent);
 }
 
 /* Un peu d'air entre deux entrées quand un libellé occupe deux lignes */
