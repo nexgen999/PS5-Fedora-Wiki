@@ -79,20 +79,33 @@
   --theme-accent: #3c6eb4;
 }
 
-/* --- Sommaire « On This Page » à gauche ----------------------------------
-   Le thème place le sommaire dans une colonne collante à droite de la page
-   (classe ml-auto). On inverse l'ordre de la rangée pour le passer à gauche,
-   juste après la navigation, et on annule la marge automatique.
+/* --- Mise en page : grande zone de documentation -------------------------
+   Le thème fixe la colonne de navigation à 288 px (style inline sur
+   [data-slot="sidebar-wrapper"]) et le sommaire à 288 px (classe w-72).
+   On ramène la navigation à 240 px, on la fait remplir cette largeur, et on
+   ramène le sommaire à 208 px pour laisser respirer le contenu.
    ------------------------------------------------------------------------- */
-@media (min-width: 1280px) {
-  [data-slot="docs"] {
-    flex-direction: row-reverse;
-  }
+[data-slot="sidebar-wrapper"] {
+  --sidebar-width: 15rem !important; /* 240px */
+}
 
+[data-slot="sidebar"] {
+  --sidebar-menu-width: 100% !important;
+}
+
+@media (min-width: 1280px) {
   [data-slot="docs"] > .ml-auto {
-    margin-left: 0;
-    margin-right: 1.5rem;
-    border-right: 1px solid var(--border);
-    padding-right: 1.25rem;
+    width: 13rem; /* 208px */
+    padding-right: 0.75rem;
   }
+}
+
+/* Le contenu prend toute la place restante, avec une marge de respiration */
+[data-slot="docs"] > .flex {
+  padding-left: 2rem;
+  padding-right: 1rem;
+}
+
+[data-slot="docs"] article {
+  max-width: none;
 }
