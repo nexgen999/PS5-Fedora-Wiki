@@ -25,6 +25,26 @@ donne ensuite quelques extensions utiles sur une PS5.
 flatpak install flathub com.mattjakeman.ExtensionManager
 ```
 
+## Autoriser une extension non compatible
+
+GNOME désactive les extensions dont la version ne correspond pas à celle du bureau.
+Quand une extension n'est plus maintenue (son script ne suit plus les mises à jour),
+on peut désactiver cette vérification :
+
+```bash
+gsettings set org.gnome.shell disable-extension-version-validation true
+```
+
+Reconnectez-vous pour que GNOME relise le réglage, puis activez l'extension depuis
+Extension Manager. Une extension incompatible peut provoquer des bugs du bureau :
+si cela arrive, désactivez-la depuis Extension Manager.
+
+Pour rétablir la vérification :
+
+```bash
+gsettings set org.gnome.shell disable-extension-version-validation false
+```
+
 ## Désinstaller Extension Manager
 
 ```bash

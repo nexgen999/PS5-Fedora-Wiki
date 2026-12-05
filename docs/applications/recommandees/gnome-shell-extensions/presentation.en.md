@@ -25,6 +25,26 @@ then gives a few useful ones on a PS5.
 flatpak install flathub com.mattjakeman.ExtensionManager
 ```
 
+## Allowing an incompatible extension
+
+GNOME disables extensions whose version does not match the desktop. When an extension
+is no longer maintained (its script stopped following updates), that check can be
+turned off:
+
+```bash
+gsettings set org.gnome.shell disable-extension-version-validation true
+```
+
+Log out and back in so GNOME reads the setting again, then enable the extension from
+Extension Manager. An incompatible extension can make the desktop misbehave: if that
+happens, turn it off from Extension Manager.
+
+To restore the check:
+
+```bash
+gsettings set org.gnome.shell disable-extension-version-validation false
+```
+
 ## Removing Extension Manager
 
 ```bash
