@@ -1,12 +1,23 @@
 ---
 title: "Installation"
-order: 21
+order: 19
 ---
 
-Installing **Hardware Control (Decky Loader)** on a PS5 running Fedora, step by step.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+Each command can be pasted straight into a terminal, with a button to copy it.
 
-See also the [full configuration guide](../../../guides/ps5-setup-guide.md).
+## With the official script
+
+The script checks Decky and the PS5 kernel interfaces, builds the plugin (inside a podman or docker container when Node.js is missing), installs it and restarts Decky. Running it again updates the plugin and keeps your settings.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NotHavocc/ps5-hwcon-plugin/main/install.sh | bash
+```
+
+## From a ZIP, without building
+
+In Decky: Settings (gear) → **Developer mode**, then **Developer** → **Install Plugin from URL**, and paste the address below. It always points at the newest release, so entering it again updates the plugin.
+
+```bash
+https://github.com/NotHavocc/ps5-hwcon-plugin/releases/latest/download/ps5-hwcon-plugin.zip
+```

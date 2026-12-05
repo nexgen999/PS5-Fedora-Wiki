@@ -127,6 +127,18 @@ nav:
         - "Présentation": applications/gaming/protonup-qt/presentation.md
         - "Installation": applications/gaming/protonup-qt/installation.md
         - "Désinstallation": applications/gaming/protonup-qt/desinstallation.md
+      - "MAKO":
+        - "Présentation": applications/gaming/mako/presentation.md
+        - "Installation": applications/gaming/mako/installation.md
+        - "Désinstallation": applications/gaming/mako/desinstallation.md
+      - "RecompLauncher":
+        - "Présentation": applications/gaming/recomplauncher/presentation.md
+        - "Installation": applications/gaming/recomplauncher/installation.md
+        - "Désinstallation": applications/gaming/recomplauncher/desinstallation.md
+      - "Boxshelf":
+        - "Présentation": applications/gaming/boxshelf/presentation.md
+        - "Installation": applications/gaming/boxshelf/installation.md
+        - "Désinstallation": applications/gaming/boxshelf/desinstallation.md
   - "Installation des composants":
     - "Python": composants/python.md
     - "Node.js": composants/nodejs.md
@@ -213,6 +225,9 @@ plugins:
             "Lutris": "Lutris"
             "Universe": "Universe"
             "ProtonUp-Qt": "ProtonUp-Qt"
+            "MAKO": "MAKO"
+            "RecompLauncher": "RecompLauncher"
+            "Boxshelf": "Boxshelf"
             "Installation des composants": "Installing components"
             "Python": "Python"
             "Node.js": "Node.js"

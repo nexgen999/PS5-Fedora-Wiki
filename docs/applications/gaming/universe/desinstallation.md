@@ -3,8 +3,28 @@ title: "Désinstallation"
 order: 69
 ---
 
-Désinstallation de **Universe** et remise du système dans son état d'origine.
+Les commandes ci-dessous retirent l'application. Vos jeux et vos fichiers personnels ne sont pas touchés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le dépôt COPR (Fedora 44 et plus)
+
+Retire les deux paquets et le raccourci **Universe Big Screen** du menu.
+
+```bash
+sudo dnf remove universe universe-desktop
+```
+
+## Avec le script (autres distributions)
+
+Le script de désinstallation retire les fichiers installés dans votre dossier personnel.
+
+```bash
+curl -fsSL https://github.com/ilyasturki/universe/releases/latest/download/install.sh | sh -s -- --uninstall
+```
+
+## Supprimer aussi les données
+
+Vos réglages, sauvegardes et enregistrements vivent dans ces dossiers : les supprimer les efface définitivement.
+
+```bash
+rm -rf ~/.config/universe ~/.local/share/universe ~/.local/state/universe ~/.cache/universe
+```

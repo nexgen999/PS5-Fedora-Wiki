@@ -1,12 +1,16 @@
 ---
 title: "Désinstallation"
-order: 22
+order: 20
 ---
 
-Désinstallation de **Hardware Control (Decky Loader)** et remise du système dans son état d'origine.
+Les commandes ci-dessous retirent l'application. Vos jeux et vos fichiers personnels ne sont pas touchés, sauf mention contraire.
 
-!!! note "Page en cours de rédaction"
-    Cette page sert de point d'entrée : la procédure détaillée, les commandes et les
-    captures d'écran seront ajoutées prochainement.
+## Avec le script officiel
 
-Voir aussi le [guide complet de configuration](../../../guides/ps5-setup-guide.md).
+Le script retire le plugin du dossier Decky et redémarre Decky.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NotHavocc/ps5-hwcon-plugin/main/install.sh | bash -s -- --uninstall
+```
+
+Le plugin se retire aussi depuis Decky Loader, dans le menu du plugin.

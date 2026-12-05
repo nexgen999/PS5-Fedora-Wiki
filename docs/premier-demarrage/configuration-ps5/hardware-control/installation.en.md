@@ -3,10 +3,21 @@ title: "Installation"
 order: 18
 ---
 
-Installing **PS5 Hardware Control** on a PS5 running Fedora, step by step.
 
-!!! note "Page in progress"
-    This page is a placeholder: the detailed procedure, commands and screenshots
-    will be added soon.
+Each command can be pasted straight into a terminal, with a button to copy it.
 
-See also the [full configuration guide](../../../guides/ps5-setup-guide.md).
+## With the official script
+
+Run the command as your normal user, not as root. Running it again updates the app and keeps your settings.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NotHavocc/ps5-hwcon-gui/main/install.sh | bash
+```
+
+## Without a password at every launch (optional)
+
+Adds a sudoers rule limited to this app. The trade-off: anything running as your user can then open it as root without a password. `--no-passwordless` removes the rule.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NotHavocc/ps5-hwcon-gui/main/install.sh | bash -s -- --passwordless
+```
