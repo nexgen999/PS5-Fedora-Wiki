@@ -162,9 +162,15 @@
   font-size: 0.95rem;
 }
 
-[data-slot="docs"] > .ml-auto a {
+/* Le thème impose `div#toc a { font-size: .8rem }` : même sélecteur, plus bas */
+div#toc a {
   font-size: 0.95rem;
   line-height: 1.45;
+}
+
+/* Les sous-sections restent légèrement plus petites */
+div#toc a[data-depth="3"] {
+  font-size: 0.9rem;
 }
 
 /* Le libellé « Sur cette page » reste discret mais lisible */
