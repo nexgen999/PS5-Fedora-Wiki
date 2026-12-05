@@ -112,6 +112,17 @@
 }
 
 /* --- Typographie ---------------------------------------------------------- */
+/* Le thème annule la marge de tous les h2 du contenu
+   (`article .typography>div:first-child>h2`), pas seulement celle du premier :
+   les titres se retrouvent collés au paragraphe précédent. On rétablit une marge
+   au-dessus des titres de section, sauf pour le tout premier. */
+article .typography > div:first-child > h2 {
+  margin-top: 2.5rem;
+}
+
+article .typography > div:first-child > h2:first-child {
+  margin-top: 0;
+}
 :root {
   --font-sans: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
     Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji",
