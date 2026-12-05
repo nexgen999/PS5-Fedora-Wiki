@@ -5,6 +5,10 @@ order: 2
 
 Ce document récapitule l'intégralité du processus de configuration post-installation pour votre PlayStation 5 sous Fedora Linux, couvrant la localisation, le contrôle du matériel PS5, l'optimisation graphique, le jeu vidéo et la gestion des extensions.
 
+!!! tip "Version vidéo"
+    Chaque étape est aussi filmée : retrouvez les 16 séquences sur la page
+    [Vidéos guide](../videos.md).
+
 ## 1. ⚙️ Configuration Initiale de l'Interface (GNOME)
 
 1. **Affichage :** `Paramètres` > `Écrans` > Ajuster la **Résolution** et la mise à l'échelle (**Scale**).

@@ -396,3 +396,20 @@ svg[role="img"] {
   height: 1.5rem !important;
   flex-shrink: 0 !important;
 }
+
+/* Lecteurs vidéo de la page « Vidéos guide » */
+.ps5-video {
+  margin: 1rem 0 2rem;
+}
+
+.ps5-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  background: #000;
+}
+
+.ps5-video img {
+  display: none;
+}

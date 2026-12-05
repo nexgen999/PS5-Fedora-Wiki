@@ -5,6 +5,10 @@ order: 3
 
 This guide provides a step-by-step walkthrough for configuring, optimizing, and maintaining a Fedora Linux environment running on PlayStation 5 hardware. It covers initial desktop setup, multi-language localization, hardware controls, GPU telemetry, gaming prerequisites, and system maintenance.
 
+!!! tip "Video version"
+    Every step is also filmed: all 16 clips are on the
+    [Video guides](../videos.en.md) page.
+
 ## 1. ⚙️ Initial GNOME Desktop Setup
 
 1. **Display:** `Settings` > `Displays` > Set **Resolution** and adjust **Scaling** to fit your TV or monitor.
