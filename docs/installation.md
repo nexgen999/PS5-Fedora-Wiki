@@ -1,9 +1,7 @@
 ---
-title: Installation
-order: 2
+title: Installation du wiki
+order: 5
 ---
-
-# Installation
 
 La documentation est construite avec [MkDocs](https://www.mkdocs.org/) et le
 thème [mkdocs-shadcn](https://github.com/asiffer/mkdocs-shadcn).

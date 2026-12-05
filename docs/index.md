@@ -3,8 +3,6 @@ title: Bienvenue
 order: 1
 ---
 
-# Bienvenue sur le wiki PS5 Fedora
-
 Ce wiki rassemble la documentation du projet **PS5 Fedora** : les images Fedora
 pour PlayStation 5, le **PS5 Fedora Manager**, les addons et les guides. Il est
 construit avec [MkDocs](https://www.mkdocs.org/) et le thème

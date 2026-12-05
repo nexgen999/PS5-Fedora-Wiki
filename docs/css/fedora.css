@@ -157,6 +157,70 @@
   font-size: 0.95rem;
 }
 
+/* Sommaire « Sur cette page » : même lisibilité que le menu de gauche */
+[data-slot="docs"] > .ml-auto {
+  font-size: 0.95rem;
+}
+
+[data-slot="docs"] > .ml-auto a {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+/* Le libellé « Sur cette page » reste discret mais lisible */
+[data-slot="docs"] > .ml-auto p {
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+}
+
+/* --- Blocs de code : cadre, coloration et bouton « copier » ---------------- */
+.typography .codehilite,
+.typography .highlight {
+  position: relative;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--muted);
+  overflow: hidden;
+}
+
+.typography .codehilite pre,
+.typography .highlight pre {
+  margin: 0;
+  padding: 1rem 3rem 1rem 1.1rem;
+  overflow-x: auto;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  background: transparent;
+}
+
+/* Bouton « copier » du thème, calé en haut à droite du bloc */
+.typography .codehilite > button,
+.typography .highlight > button {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--background);
+  color: var(--muted-foreground);
+  opacity: 0.85;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.typography .codehilite > button:hover,
+.typography .highlight > button:hover {
+  opacity: 1;
+  color: var(--primary);
+  background: var(--accent);
+}
+
 /* Logo Fedora un peu plus visible dans la barre du haut */
 svg[role="img"] {
   width: 1.5rem !important;

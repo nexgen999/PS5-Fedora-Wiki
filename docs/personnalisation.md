@@ -1,9 +1,7 @@
 ---
 title: Personnalisation
-order: 3
+order: 6
 ---
-
-# Personnalisation
 
 ## Palette Fedora
 
