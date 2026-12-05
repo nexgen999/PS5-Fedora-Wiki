@@ -29,6 +29,49 @@ Pour changer une couleur, modifier la variable correspondante dans
 }
 ```
 
+## Catégories et sous-catégories
+
+La navigation latérale du thème est construite à partir de la section `nav` de
+`mkdocs.yml`. Pour regrouper des pages, on imbrique simplement des listes :
+
+```yaml
+nav:
+  - Accueil: index.md
+  - Système:
+      - Installation:
+          - Guide d'installation: guides/ps5-setup-guide.md
+          - Commandes: commandes.md
+      - Personnalisation: personnalisation.md
+  - Wiki:
+      - Installation du wiki: installation.md
+      - Écrire une page: redaction.md
+```
+
+Un nom suivi de `:` sans fichier crée une catégorie ; un nom suivi d'un fichier
+`.md` crée un lien. Le thème affiche alors :
+
+- une catégorie de premier niveau (`Système`) en titre de section, non
+  cliquable ;
+- une sous-catégorie (`Installation`) en bloc dépliable, ouvert quand une de ses
+  pages est active ;
+- les pages du niveau atteint en dessous.
+
+!!! warning "Trois niveaux au maximum"
+    Le thème n'affiche que deux niveaux de catégories : au-delà, les pages du
+    quatrième niveau sont ignorées dans la barre latérale (elles restent
+    accessibles par leur URL et la recherche).
+
+Deux points à connaître :
+
+- l'ordre des pages est celui du front matter (`order: 3`), l'ordre des
+  catégories est celui de `nav` ;
+- chaque nom de catégorie doit être ajouté à `nav_translations` du plugin i18n,
+  sinon la version anglaise garde le titre français.
+
+Pour des catégories directement dans la barre du haut, le thème propose
+l'option `topbar_sections: true` : la barre latérale n'affiche plus que les pages
+de la catégorie active.
+
 ## Disposition
 
 La navigation est une colonne de 240 px à gauche ; le sommaire « Sur cette page »

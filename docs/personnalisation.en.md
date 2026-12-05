@@ -27,6 +27,47 @@ To change a colour, edit the matching variable in `docs/css/fedora.css`:
 }
 ```
 
+## Categories and sub-categories
+
+The theme builds the sidebar from the `nav` section of `mkdocs.yml`. To group
+pages, simply nest lists:
+
+```yaml
+nav:
+  - Accueil: index.md
+  - Système:
+      - Installation:
+          - Guide d'installation: guides/ps5-setup-guide.md
+          - Commandes: commandes.md
+      - Personnalisation: personnalisation.md
+  - Wiki:
+      - Installation du wiki: installation.md
+      - Écrire une page: redaction.md
+```
+
+A name followed by `:` and no file creates a category; a name followed by a
+`.md` file creates a link. The theme then shows:
+
+- a first-level category (`Système`) as a section heading, not clickable;
+- a sub-category (`Installation`) as a collapsible block, open when one of its
+  pages is active;
+- the pages of the deepest level below.
+
+!!! warning "Three levels at most"
+    The theme only renders two levels of categories: beyond that, pages on the
+    fourth level are dropped from the sidebar (they stay reachable by URL and
+    through search).
+
+Two things to know:
+
+- pages are ordered by their front matter (`order: 3`), categories by their
+  position in `nav`;
+- every category name must also be added to the i18n `nav_translations`,
+  otherwise the English build keeps the French title.
+
+For categories in the top bar instead, the theme offers `topbar_sections: true`:
+the sidebar then only lists the pages of the active category.
+
 ## Layout
 
 Navigation is a 240 px column on the left; the theme's "On this page" summary is

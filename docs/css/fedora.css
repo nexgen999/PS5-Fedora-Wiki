@@ -262,6 +262,68 @@
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 }
 
+/* --- En-tête : barre de recherche centrée ---------------------------------
+   Le thème place la recherche dans le groupe de droite avec une largeur fixe
+   (10rem à 16rem) et le libellé français, plus long, déborde du bouton puis
+   passe sous le sélecteur FR/EN. On sort donc la recherche du flux pour la
+   centrer dans l'en-tête, en tronquant le libellé proprement.
+   ------------------------------------------------------------------------- */
+header .container-wrapper > div {
+  position: relative;
+}
+
+header .ml-auto > div:has(#search-dialog) {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* Sous 1024 px le libellé est court et le logo occupe la gauche :
+     une largeur modeste évite de coller au titre du site. */
+  width: 11rem;
+}
+
+@media (min-width: 64rem) {
+  header .ml-auto > div:has(#search-dialog) {
+    width: clamp(18rem, 30vw, 24rem);
+  }
+}
+
+header .ml-auto > div:has(#search-dialog) > div,
+header button.search {
+  width: 100%;
+}
+
+header button.search {
+  overflow: hidden;
+}
+
+header button.search > span {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Libellé court sous 1024 px (point de rupture lg du thème), long au-dessus */
+header button.search > span:first-child {
+  display: none;
+}
+
+header button.search > span:last-child {
+  display: block;
+}
+
+@media (min-width: 64rem) {
+  header button.search > span:first-child {
+    display: block;
+  }
+
+  header button.search > span:last-child {
+    display: none;
+  }
+}
+
 /* Logo Fedora un peu plus visible dans la barre du haut */
 svg[role="img"] {
   width: 1.5rem !important;
