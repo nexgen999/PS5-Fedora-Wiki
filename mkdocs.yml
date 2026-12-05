@@ -139,6 +139,24 @@ nav:
         - "Présentation": applications/gaming/boxshelf/presentation.md
         - "Installation": applications/gaming/boxshelf/installation.md
         - "Désinstallation": applications/gaming/boxshelf/desinstallation.md
+    - "IA":
+      - "Index": applications/ia/index.md
+      - "Ollama":
+        - "Présentation": applications/ia/ollama/presentation.md
+        - "Installation": applications/ia/ollama/installation.md
+        - "Gérer les modèles": applications/ia/ollama/modeles.md
+        - "Désinstallation": applications/ia/ollama/desinstallation.md
+    - "Développeur":
+      - "Index": applications/developpeur/index.md
+      - "Open WebUI":
+        - "Présentation": applications/developpeur/open-webui/presentation.md
+        - "Installation": applications/developpeur/open-webui/installation.md
+        - "Désinstallation": applications/developpeur/open-webui/desinstallation.md
+      - "VSCodium":
+        - "Présentation": applications/developpeur/vscodium/presentation.md
+        - "Installation": applications/developpeur/vscodium/installation.md
+        - "Désinstallation": applications/developpeur/vscodium/desinstallation.md
+      - "Relier Ollama à VSCodium": applications/developpeur/ollama-vscodium.md
   - "Installation des composants":
     - "Python": composants/python.md
     - "Node.js": composants/nodejs.md
@@ -228,6 +246,13 @@ plugins:
             "MAKO": "MAKO"
             "RecompLauncher": "RecompLauncher"
             "Boxshelf": "Boxshelf"
+            "IA": "AI"
+            "Ollama": "Ollama"
+            "Gérer les modèles": "Managing models"
+            "Développeur": "Developer"
+            "Open WebUI": "Open WebUI"
+            "VSCodium": "VSCodium"
+            "Relier Ollama à VSCodium": "Connecting Ollama to VSCodium"
             "Installation des composants": "Installing components"
             "Python": "Python"
             "Node.js": "Node.js"

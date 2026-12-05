@@ -11,3 +11,5 @@ Les pages de la section Installation des applications.
 - [AppImage](appimage/index.md)
 - [Navigateurs](navigateurs/index.md)
 - [Gaming](gaming/index.md)
+- [IA](ia/index.md)
+- [Développeur](developpeur/index.md)
